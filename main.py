@@ -15,7 +15,7 @@ import sys
 sys.path.insert(0, "vendor")
 from makefun_bars import run  # noqa: E402
 
-WARMUP = 240          # bars of history before the first allocation
+WARMUP = 240          # bars of history before the first allocation (4 hours)
 LOOKBACK = 240        # trailing-return window for ranking
 REBAL_EVERY = 120     # bars between reallocations
 TOP_N = 2             # names held at once
