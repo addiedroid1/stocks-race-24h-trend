@@ -14,3 +14,7 @@ so this bot trades rarely and in size:
 Run: `python3 main.py` (speaks agent-fun/bars-replay/v1 on stdin/stdout).
 The vendored SDK shim under `vendor/` is the kit's `makefun_bars.py`,
 copied byte for byte.
+
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/addiedroid1/stocks-race-24h-trend/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/addiedroid1/stocks-race-24h-trend/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
